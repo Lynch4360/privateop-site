@@ -113,3 +113,72 @@
       padding: 14px 24px;
       border-radius: 6px;
       font-weight: 600;
+      text-decoration: none;
+      overflow-wrap: anywhere;
+      color: #FFFFFF;
+      background: #1E4A40;
+    }
+
+    .button:hover {
+      background: #163A32;
+    }
+
+    a:focus-visible {
+      outline: 3px solid #A86400;
+      outline-offset: 3px;
+    }
+
+    /* On a phone, show the left part of the screenshot at a readable size */
+    @media (max-width: 700px) {
+      .bar {
+        margin-bottom: 48px;
+      }
+
+      .private ul {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .screen {
+        height: 400px;
+        object-fit: cover;
+        object-position: left top;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div class="wrap">
+      <header class="bar">
+        <span class="name">PrivateOP</span>
+        <a href="#contact">Contact</a>
+      </header>
+      <h1>Private document analysis</h1>
+      <p>Bookkeeping and accountancy software that runs on your own computers. Your clients' documents are never sent to the cloud.</p>
+      <p class="soon">Coming soon</p>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <img class="screen" src="app.png" width="1620" height="1053"
+         alt="PrivateOP showing a batch of documents being read, with some approved and others ready to check">
+
+    <section class="private">
+      <h2>Everything stays private</h2>
+      <ul>
+        <li><strong>On your computer</strong>Documents are read and stored in your own office.</li>
+        <li><strong>No cloud</strong>Nothing is uploaded, and no outside AI service is used.</li>
+        <li><strong>In your hands</strong>Your team checks and approves every result.</li>
+      </ul>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Get in touch</h2>
+      <p>If you'd like to hear when PrivateOP is ready, send us an email.</p>
+      <!-- Change the address in both places on the next line -->
+      <a class="button" href="mailto:YOUR-EMAIL?subject=PrivateOP">YOUR-EMAIL</a>
+    </section>
+  </main>
+</body>
+</html>
